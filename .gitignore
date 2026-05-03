@@ -1,0 +1,17 @@
+# Maven build folder
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Mac files
+.DS_Store
+
+# Environment variables / secrets
+.env
+*.env
+
+# Log files
+*.log
